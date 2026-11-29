@@ -1,0 +1,64 @@
+body {
+    background-color: #262626;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.logo a {
+    font-size: 28px;
+    color: #f5a623;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h1 span {
+    color: #f5a623;
+}
+
+img {
+    width: 250px;
+}
+
+.btn {
+    background-color: #f5a623;
+    color: #262626;
+    font-size: 16px;
+}
+
+h2 {
+    color: #f5a623;
+    font-size: 30px;
+}
+
+.card {
+    margin-bottom: 10px;
+}
+
+.card-blue { background-color: #206991; }
+.card-gold { background-color: #937323; }
+.card-purple { background-color: #822e7c; }
+.card-green { background-color: #167a36; }
+
+.icon {
+    width: 35px;
+}
+
+p, label {
+    color: #888;
+    font-size: 14px;
+    display: block;
+}
+
+span {
+    background-color: #333;
+    color: #777;
+    font-size: 14px;
+    
+}
